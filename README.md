@@ -1,10 +1,10 @@
-# Mario Medrano Paredes
+# Mario Medrano
 
 **AI/ML Engineer**
 
-I'm a Telecommunications Engineer specializing in LLMs, AI agents and computer vision, with a background that also covers signal processing, RF systems, and IoT hardware. I'm drawn to research, startups, and building innovative projects, and I especially enjoy the challenge of taking ideas from experimentation to working products.
+I am an Electrical and Computer Engineer specializing in machine learning, LLMs, autonomous agents, and computer vision. I complement this with a solid background in signal processing, communication networks, and embedded hardware. As both a published researcher and an active startup founder, I am passionate about taking ambitious ideas from early experimentation to working products.
 
-I thrive in collaborative environments that value continuous learning and technically demanding work, and I'm passionate about the intersection of engineering, data, and applied intelligence.
+I thrive in collaborative environments focused on technical innovation, continuous learning, and tackling complex challenges with a rigorous, results-oriented approach.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat)](https://medpar.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/medpar/)
