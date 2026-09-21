@@ -16,7 +16,7 @@ I thrive in collaborative environments focused on technical innovation, continuo
 
 ### [Caudals: AI Data Startup](https://caudals.com)
 
-A cofounded AI data startup that connects companies owning proprietary data with AI teams that need clean, compliant, ML-ready datasets. Caudals handles the messy middle: sourcing, rights and privacy review, cleaning, anonymization, curation, labeling, QA, and delivery, turning raw company data into training, fine-tuning, and evaluation datasets.
+A cofounded AI data startup that connects companies owning proprietary data with AI teams that need clean, compliant, ML-ready datasets. [Caudals](https://caudals.com) handles the messy middle: sourcing, rights and privacy review, cleaning, anonymization, curation, labeling, QA, and delivery, turning raw company data into training, fine-tuning, and evaluation datasets.
 
 ### [Human Pose Estimation & Gait Segmentation](https://github.com/medpar/Gait-Segmentation-Model)
 
@@ -36,13 +36,11 @@ A full-stack IoT sensor node built around a RISC-V soft core on a Lattice iCE40 
 
 ### [Paving the Way Towards Kinematic Assessment Using Monocular Video: A Benchmark of State-of-the-Art Deep-Learning-Based 3D Human Pose Estimators Against Inertial Sensors in Daily Living Activities](https://doi.org/10.1007/s10462-026-11559-w)
 
-First author · *Artificial Intelligence Review*, Springer  
-DOI: [https://doi.org/10.1007/s10462-026-11559-w](https://doi.org/10.1007/s10462-026-11559-w)
+First author · [*Artificial Intelligence Review*, Springer](https://doi.org/10.1007/s10462-026-11559-w)
 
 ### [Comparative evaluation of monocular deep learning pose estimation and IMU-based systems for remote kinematic assessment](https://doi.org/10.1016/j.gaitpost.2025.07.234)
 
-First author · *Gait & Posture*, Elsevier  
-DOI: [https://doi.org/10.1016/j.gaitpost.2025.07.234](https://doi.org/10.1016/j.gaitpost.2025.07.234)
+First author · [*Gait & Posture*, Elsevier](https://doi.org/10.1016/j.gaitpost.2025.07.234)
 
 ---
 
