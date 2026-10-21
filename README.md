@@ -6,7 +6,7 @@ I am an Electrical and Computer Engineer specializing in machine learning, LLMs,
 
 I thrive in collaborative environments focused on technical innovation, continuous learning, and tackling complex challenges with a rigorous, results-oriented approach.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat)](https://medpar.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat)](https://mariomedpar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/medpar/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat)](mailto:mariomedpar@gmail.com)
 
